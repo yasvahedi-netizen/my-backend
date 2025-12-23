@@ -1,0 +1,6 @@
+
+{
+  "name": "ZenJournal",
+  "description": "A minimal, calm, and personalized journaling app with multilingual support and rich text customization.",
+  "requestFramePermissions": ["camera"]
+}
